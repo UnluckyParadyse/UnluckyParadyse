@@ -1,8 +1,8 @@
 ![Header](./github-header-banner.png)
 
-<h1>
+<h1 lign="left">
 
-Me entiendo un poco en
+Me entiendo un poco en 
 
   
 </h1>
