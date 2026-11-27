@@ -1,11 +1,8 @@
 ![Header](./github-header-banner.png)
 
 
-
-<p 
-  style="font-size: 24px;
-  font-weight: bold;
->
+<p style="font-size: 24px; font-weight: bold;">Me entiendo un poco en</p>
+  
   Me entiendo un poco en
 </p>
 
