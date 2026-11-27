@@ -2,7 +2,7 @@
 
 
 
-<p><strong>Me entiendo un poco en</strong></p>
+<p style="font-size: 24px; font-weight: bold;>Me entiendo un poco en</p>
 
 | Front End |
 | :-------: |
