@@ -8,7 +8,7 @@
 
 | Back End |
 | :-------: |
-| <img height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain.svg" /><img height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" /><img height="50px" width="50px"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/djangorest/djangorest-plain.svg" style="filter: invert(1);" />|
+| <img height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-plain.svg" /><img height="50px" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" /><img height="50px" width="50px"  src="https://github.com/UnluckyParadyse/UnluckyParadyse/blob/main/django-rest-icon.svg" />|
 
 | Control de versiones |
 | :-------: |
