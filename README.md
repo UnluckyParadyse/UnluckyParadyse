@@ -1,13 +1,10 @@
-![Header](./github-header-banner.png)
-
-<h1 align="left">
+#![Header](./github-header-banner.png)
 
 
-Me entiendo un poco en 
+
+##Me entiendo un poco en 
 
   
-</h1>
-
 
 | Front End |
 | :-------: |
