@@ -12,7 +12,7 @@
 
 | Control de versiones |
 | :-------: |
-| <img  height="50px" width="50px"   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /><img height="50px" width="50px" src="https://https://github.com/UnluckyParadyse/UnluckyParadyse/github-icon.svg"/>|
+| <img  height="50px" width="50px"   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" /><img height="50px" width="50px" src="https://github.com/UnluckyParadyse/UnluckyParadyse/blob/main/github-icon.svg"/>|
 
 
 
