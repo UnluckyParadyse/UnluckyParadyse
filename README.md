@@ -1,6 +1,6 @@
 ![Header](./github-header-banner.png)
 
-<h1 lign="left">
+<h1 align="left">
 
 
 Me entiendo un poco en 
