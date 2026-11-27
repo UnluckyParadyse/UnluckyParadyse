@@ -2,7 +2,7 @@
 
 
 
-<h1>Me entiendo un poco en</h1>
+<p><strong>Me entiendo un poco en</strong></p>
 
 | Front End |
 | :-------: |
