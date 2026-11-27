@@ -2,7 +2,6 @@
 
 <h1 lign="left">
 
----
 
 Me entiendo un poco en 
 
